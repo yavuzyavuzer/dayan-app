@@ -1,0 +1,121 @@
+# Dayan
+
+> İnternet ve şebeke yokken çalışan deprem ve hayatta kalma uygulaması. İlk yardım, enkaz düdüğü, SOS feneri ve aile acil planı ücretsiz. Hesap ve reklam yok.
+
+Dayan, depremde, selde ve uzun kesintide internetsiz çalışan bir hayatta kalma rehberidir. İlk yardım adımları, enkaz düdüğü ve SOS feneri telefonunda hazır durur.
+
+## Hayat kurtaran bölümler her zaman ücretsiz
+
+- İlk yardım ve acil durumlar, kalp masajı tempo sayacı
+- Düdük, SOS feneri ve enkaz modu
+- Bluetooth “buradayım” işareti, yakındaki Dayan telefonlarını arama
+- “Ne yapmalıyım?” sihirbazı
+- Su, barınak, ateş, yiyecek, hijyen, güvenlik
+- Acil kart, çocuk kimlik kartı, aile acil planı
+- Tek düğmeyle “iyiyim” mesajı
+- Hazırlık listesi, envanter, tatbikat
+- Büyük düğmeli kolay ekran, yazarak konuşma
+
+## Tam sürüm: 249,99 TL
+
+Bir kere ödenir, abonelik yok.
+
+- Çevrimdışı ülke haritası ve iz kaydı
+- Telefonda çalışan yapay zekâya soru sorma
+- Çevrimdışı Vikipedi
+- Şifalı bitkiler ve fotoğraftan bitki tanıma
+- Telsiz, Mors, düğüm, alet yapımı
+- Akü, yakıt ve su hesapları
+- Tarım, tamir, elektrik, zanaat rehberleri
+
+## Sık sorulanlar
+
+### Dayan internetsiz çalışır mı?
+
+Evet. İlk yardım, düdük, fener, sihirbaz, kartlar ve rehberler internet ve şebeke olmadan çalışır. Harita, Vikipedi ve yapay zekâ paketleri bir kez indirilir, sonra onlar da internetsiz kullanılır.
+
+### Deprem için ücretsiz bir uygulama mı?
+
+Evet, uygulama ücretsiz indirilir ve hayat kurtaran bölümlerin hepsi ücretsizdir. Harita, yapay zekâ ve yeniden kurma rehberleri gibi ek bölümler bir kerelik 249,99 TL'lik Tam sürümle açılır. Abonelik yoktur.
+
+### Enkaz altında ne işe yarar?
+
+Enkaz modu tek dokunuşla pil tasarruflu düdüğü başlatır, ekranı kısar ve yakınlarına göndermen için konumlu mesaj taslağı hazırlar. Mesaj ancak telefon şebekesi varsa gider. Kurtarılmayı garanti etmez.
+
+### Deprem olacağını önceden haber verir mi?
+
+Hayır. Dayan bir erken uyarı uygulaması değildir. Sarsıntı öncesinde hazırlığa, sonrasında ne yapacağına yardım eder.
+
+### Kişisel bilgilerim bir yere gönderiliyor mu?
+
+Hayır. Hesap, reklam ve izleme yoktur. Kartların, planların ve notların yalnız telefonunda kalır.
+
+### Android sürümü var mı?
+
+Şimdilik yok. Dayan iPhone içindir (iOS 15.5 ve üstü).
+
+### Doktorun ya da 112'nin yerine geçer mi?
+
+Hayır. Dayan bilgi amaçlıdır, tıbbi cihaz değildir. Acil durumda önce 112'yi ara.
+
+Dayan bilgi amaçlıdır; tıbbi cihaz değildir, teşhis veya tedavi yerine geçmez. Acil durumda önce 112'yi ara. Hiçbir yabani bitkiyi veya mantarı yalnız bu uygulamaya bakarak yeme.
+
+> An earthquake and survival app that works without internet or phone signal. First aid, rescue whistle, SOS light and family emergency plan are free. No account, no ads.
+
+Dayan is a survival guide that works offline in an earthquake, flood or long power cut. First aid steps, a rescue whistle and an SOS light are ready on your phone.
+
+## Life-saving parts are always free
+
+- First aid and emergencies, with a CPR pace counter
+- Whistle, SOS light and trapped mode
+- Bluetooth “I am here” beacon, search for nearby Dayan phones
+- “What should I do?” guide
+- Water, shelter, fire, food, hygiene, safety
+- Emergency card, child ID card, family plan
+- One-button “I am OK” message
+- Preparedness checklist, inventory, drills
+- Easy screen with big buttons, talk by writing
+
+## Full version: $9.99
+
+US price. Pay once, no subscription.
+
+- Offline country maps and track recording
+- Ask an AI that runs on your phone
+- Offline Wikipedia
+- Medicinal plants and plant ID from a photo
+- Radio, Morse code, knots, toolmaking
+- Battery, fuel and water calculators
+- Farming, repair, electricity and craft guides
+
+## Questions
+
+### Does Dayan work without internet?
+
+Yes. First aid, whistle, torch, the step-by-step guide, cards and manuals work with no internet or signal. Map, Wikipedia and AI packs are downloaded once and then work offline too.
+
+### Is it free?
+
+The app is free to download and every life-saving section is free. Extras such as maps, AI and rebuild guides open with a one-time Full version purchase ($9.99 in the US). There is no subscription.
+
+### How does it help if I am trapped?
+
+One tap starts a battery-saving whistle, dims the screen and drafts a message with your location for your contacts. The message is sent only if there is a phone signal. It does not guarantee rescue.
+
+### Does it warn before an earthquake?
+
+No. Dayan is not an early-warning app. It helps you prepare beforehand and decide what to do afterwards.
+
+### Is my data sent anywhere?
+
+No. There are no accounts, ads or tracking. Your cards, plans and notes stay on your phone.
+
+### Is there an Android version?
+
+Not yet. Dayan is for iPhone (iOS 15.5 or later).
+
+### Does it replace a doctor or emergency services?
+
+No. Dayan is for information only and is not a medical device. In an emergency, call your local emergency number first.
+
+Dayan is for information only. It is not a medical device and does not replace diagnosis or treatment. In an emergency, call your local emergency number first. Never eat a wild plant or mushroom based on this app alone.
